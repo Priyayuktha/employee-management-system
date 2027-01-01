@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Employee Greeting</title>
+</head>
+<body>
+
+  <h1>Employee Management System</h1>
+
+  <input
+    id="employeeName"
+    type="text"
+    placeholder="Enter employee name"
+  />
+
+  <button id="greetButton">Greet Employee</button>
+
+  <h2 id="message"></h2>
+
+  <script>
+    const input = document.getElementById("employeeName");
+    const button = document.getElementById("greetButton");
+    const message = document.getElementById("message");
+
+    button.addEventListener("click", () => {
+      const name = input.value;
+      message.textContent = `Welcome ${name}!`;
+    });
+  </script>
+
+</body>
+</html>

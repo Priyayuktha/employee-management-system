@@ -5,6 +5,7 @@ function App() {
     { id: 102, name: "Rahul", department: "HR", salary: 25000 },
     { id: 103, name: "Ananya", department: "Finance", salary: 35000 },
     { id: 104, name: "Sneha", department: "Testing", salary: 28000 },
+    { id: 105, name: "Kiran", department: "IT", salary: 32000 },
   ];
 
   return (
